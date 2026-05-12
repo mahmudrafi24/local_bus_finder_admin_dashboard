@@ -1,0 +1,21 @@
+:root {
+  --bg-primary:     #0A0D1A;
+  --bg-surface:     #141828;
+  --bg-elevated:    #1E2440;
+  --accent-teal:    #00D4AA;
+  --accent-purple:  #6C63FF;
+  --accent-amber:   #F59E0B;
+  --accent-red:     #EF4444;
+  --text-primary:   #E8EAF0;
+  --text-secondary: #9EA3B8;
+  --border:         rgba(255,255,255,0.08);
+  --glass-bg:       rgba(255,255,255,0.05);
+  --glass-border:   rgba(255,255,255,0.12);
+  --shadow:         0 8px 32px rgba(0,0,0,0.4);
+  --sidebar-width:  240px;
+  --topbar-height:  64px;
+  --font-family:    'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --radius:         16px;
+  --radius-sm:      8px;
+  --radius-xs:      4px;
+}
